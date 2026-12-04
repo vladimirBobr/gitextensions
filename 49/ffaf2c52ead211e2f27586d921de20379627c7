@@ -1,0 +1,20 @@
+src/app/GitUI/CommandsDialogs/FormCheckoutBranch.cs
+  s_b2eee4f66000bd::t_9a73ddbacf7b9a 221-226
+  s_b2eee4f66000bd::t_ee3e7e5390df54 40,237-254,549-558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "49ffaf2c52ead211e2f27586d921de20379627c7",
+  "prompts": {},
+  "sessions": {
+    "s_b2eee4f66000bd": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e3663dfedffe8Y86meXXAhpOTd",
+        "model": "unknown"
+      },
+      "human_author": "Vladimir Bobrovsky <bobrovskiivs@yandex.ru>"
+    }
+  }
+}
