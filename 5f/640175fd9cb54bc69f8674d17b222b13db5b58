@@ -1,5 +1,5 @@
 src/app/GitUI/CommandsDialogs/FormCheckoutBranch.cs
-  s_b2eee4f66000bd::t_9a73ddbacf7b9a 220-227,229-238,240,242-243
+  s_b2eee4f66000bd::t_9a73ddbacf7b9a 220-227,223-226,227,229-238,240,242-243
 ---
 {
   "schema_version": "authorship/3.0.0",
