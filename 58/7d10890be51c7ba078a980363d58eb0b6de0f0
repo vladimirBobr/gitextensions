@@ -1,0 +1,19 @@
+contributors.txt
+  s_458cd5c0aba2b6::t_078d318bc36c24 248-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "587d10890be51c7ba078a980363d58eb0b6de0f0",
+  "prompts": {},
+  "sessions": {
+    "s_458cd5c0aba2b6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e1189cb63ffewnqR4WTSc0rA48",
+        "model": "unknown"
+      },
+      "human_author": "Vladimir Bobrovsky <bobrovskiivs@yandex.ru>"
+    }
+  }
+}
